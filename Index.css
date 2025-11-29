@@ -1,0 +1,265 @@
+/* index.css - Modern styling without CSS variables */
+
+/* ------- Global Reset & Base Styles ------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #f6f8fb 0%, #f7f8fa 100%);
+  color: #0f1724;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn {
+  background: #0b74ff;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #095dcc;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #0b74ff;
+  color: #0b74ff;
+}
+
+.btn-outline:hover {
+  background: #0b74ff;
+  color: white;
+}
+
+/* ------- NAVBAR ------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #e1e4e9;
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Desktop Navigation */
+.nav-center {
+  display: none;
+  gap: 25px;
+}
+
+.nav-center a {
+  color: #5c6470;
+  font-weight: bold;
+}
+
+.nav-center a:hover {
+  color: #0b74ff;
+}
+
+/* Right Auth Buttons */
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+
+/* ------- HERO SECTION ------- */
+.hero {
+  background: linear-gradient(120deg, #0b74ff2b, #0b9bff18);
+  text-align: left;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* ------- ABOUT SECTION ------- */
+.about {
+  padding: 50px 25px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.feature-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.feature-box h3 {
+  color: #0b74ff;
+  margin-bottom: 8px;
+}
+
+/* ------- SERVICES ------- */
+.services {
+  padding: 50px 25px;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #0b74ff;
+  margin-bottom: 10px;
+}
+
+/* ------- TESTIMONIALS ------- */
+.testimonials {
+  padding: 50px 25px;
+  text-align: center;
+}
+
+.testimonials-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  color: #555;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.testimonials p {
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+/* ------- CTA ------- */
+.cta {
+  background: #eaf4ff;
+  padding: 35px 20px;
+  border-radius: 12px;
+  margin: 40px 20px;
+  text-align: center;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+
+.cta p {
+  margin-bottom: 18px;
+  color: #555;
+}
+
+/* ------- FOOTER ------- */
+.footer {
+  background: #fff;
+  text-align: center;
+  padding: 20px;
+  border-top: 1.5px solid #e1e4e9;
+  margin-top: 50px;
+}
+
+.footer p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* ------- RESPONSIVE BREAKPOINTS ------- */
+@media (min-width: 700px) {
+  .nav-center {
+    display: flex;
+  }
+
+  .hero-text {
+    max-width: 900px;
+  }
+
+  .about-features {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .service-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .cta p {
+    margin-bottom: 0;
+  }
+}

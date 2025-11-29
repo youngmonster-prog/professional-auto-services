@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Professional Auto Services</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <form action="login_process.php" method="POST" class="auth-form">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Login to manage your car services</p>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input
+            type="password"
+            name="password"
+            placeholder="Enter password"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+
+        <p class="switch-auth">
+          Don't have an account? <a href="register.html">Create Account</a>
+        </p>
+      </form>
+    </div>
+  </body>
+</html>
